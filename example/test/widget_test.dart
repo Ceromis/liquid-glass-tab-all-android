@@ -1,4 +1,4 @@
-import 'package:ceromis_ui_example/main.dart';
+import 'package:liquid_glass_tab_all_android_example/main.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 

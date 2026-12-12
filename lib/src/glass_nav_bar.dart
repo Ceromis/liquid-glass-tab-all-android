@@ -1,4 +1,4 @@
-// Adapted for ceromis_ui from AdGuard Home Manager (Mod). See NOTICE.
+// Adapted for liquid_glass_tab_all_android from AdGuard Home Manager (Mod). See NOTICE.
 import 'dart:async';
 
 import 'dart:math' as math;
@@ -61,7 +61,7 @@ class _GlassNavBarState extends State<GlassNavBar>
     damping: 23,
   );
   static final _angles = const EventChannel(
-    'dev.ceromis.ceromis_ui/tilt',
+    'dev.ceromis.liquid_glass_tab_all_android/tilt',
   ).receiveBroadcastStream();
   static const _inset = 4.0;
 
@@ -147,10 +147,10 @@ class _GlassNavBarState extends State<GlassNavBar>
   Future<void> _loadLens() async {
     try {
       final program = await FragmentProgram.fromAsset(
-        'packages/ceromis_ui/shaders/nav_backdrop.frag',
+        'packages/liquid_glass_tab_all_android/shaders/nav_backdrop.frag',
       );
       final tabs = await FragmentProgram.fromAsset(
-        'packages/ceromis_ui/shaders/nav_content.frag',
+        'packages/liquid_glass_tab_all_android/shaders/nav_content.frag',
       );
       if (!mounted) return;
       setState(() {

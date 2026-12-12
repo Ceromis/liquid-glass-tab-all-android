@@ -1,5 +1,5 @@
-name: ceromis_ui_example
-description: Interactive example for ceromis_ui.
+name: liquid_glass_tab_all_android_example
+description: Interactive example for liquid_glass_tab_all_android.
 publish_to: none
 version: 0.1.0+1
 environment:
@@ -7,7 +7,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  ceromis_ui:
+  liquid_glass_tab_all_android:
     path: ../
 dev_dependencies:
   flutter_test:

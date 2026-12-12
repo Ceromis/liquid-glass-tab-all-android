@@ -1,4 +1,4 @@
-// Adapted for ceromis_ui from AdGuard Home Manager (Mod). See NOTICE.
+// Adapted for liquid_glass_tab_all_android from AdGuard Home Manager (Mod). See NOTICE.
 #include <flutter/runtime_effect.glsl>
 
 uniform vec2 uSize;

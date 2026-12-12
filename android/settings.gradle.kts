@@ -1,1 +1,1 @@
-rootProject.name = "ceromis_ui"
+rootProject.name = "liquid_glass_tab_all_android"

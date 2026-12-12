@@ -1,4 +1,4 @@
-import 'package:ceromis_ui/ceromis_ui.dart';
+import 'package:liquid_glass_tab_all_android/liquid_glass_tab_all_android.dart';
 import 'package:flutter/material.dart';
 
 void main() => runApp(const Gallery());
@@ -39,7 +39,7 @@ class _GalleryState extends State<Gallery> {
       extendBody: true,
       appBar: AppBar(
         title: const Text(
-          'Ceromis UI',
+          'Liquid Glass Tab',
           style: TextStyle(fontWeight: FontWeight.bold),
         ),
         actions: [

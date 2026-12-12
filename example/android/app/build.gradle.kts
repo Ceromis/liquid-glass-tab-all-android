@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "dev.ceromis.ceromis_ui_example"
+    namespace = "dev.ceromis.liquid_glass_tab_all_android_example"
     compileSdk = 36
     ndkVersion = "28.2.13676358"
 
@@ -15,7 +15,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "dev.ceromis.ceromis_ui_example"
+        applicationId = "dev.ceromis.liquid_glass_tab_all_android_example"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = flutter.minSdkVersion

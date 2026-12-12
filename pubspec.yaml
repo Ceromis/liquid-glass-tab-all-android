@@ -1,7 +1,7 @@
-name: ceromis_ui
-description: A floating Flutter navigation bar with draggable glass refraction, elastic motion and tilt-responsive Android highlights.
+name: liquid_glass_tab_all_android
+description: Liquid Glass Tab bar for Flutter on Android 7.0+ with draggable refraction, tilt lighting and a blur fallback for older devices.
 version: 0.1.0
-repository: https://github.com/Ceromis/ceromis_ui
+repository: https://github.com/Ceromis/liquid-glass-tab-all-android
 environment:
   sdk: ">=3.10.0 <4.0.0"
   flutter: ">=3.38.0"
@@ -16,8 +16,8 @@ flutter:
   plugin:
     platforms:
       android:
-        package: dev.ceromis.ceromis_ui
-        pluginClass: CeromisUiPlugin
+        package: dev.ceromis.liquid_glass_tab_all_android
+        pluginClass: LiquidGlassTabPlugin
   shaders:
     - shaders/nav_backdrop.frag
     - shaders/nav_content.frag

@@ -1,4 +1,4 @@
-package dev.ceromis.ceromis_ui_example
+package dev.ceromis.liquid_glass_tab_all_android_example
 
 import io.flutter.embedding.android.FlutterActivity
 

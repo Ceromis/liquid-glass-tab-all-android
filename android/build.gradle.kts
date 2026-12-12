@@ -1,4 +1,4 @@
-group = "dev.ceromis.ceromis_ui"
+group = "dev.ceromis.liquid_glass_tab_all_android"
 version = "1.0-SNAPSHOT"
 
 buildscript {
@@ -26,7 +26,7 @@ plugins {
 }
 
 android {
-    namespace = "dev.ceromis.ceromis_ui"
+    namespace = "dev.ceromis.liquid_glass_tab_all_android"
 
     compileSdk = 36
 

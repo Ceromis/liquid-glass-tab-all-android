@@ -1,5 +1,5 @@
-// Adapted for Ceromis UI from AdGuard Home Manager (Mod). See NOTICE.
-package dev.ceromis.ceromis_ui
+// Adapted for Liquid Glass Tab All Android from AdGuard Home Manager (Mod). See NOTICE.
+package dev.ceromis.liquid_glass_tab_all_android
 
 import android.content.Context
 import android.hardware.display.DisplayManager
@@ -15,13 +15,13 @@ import kotlin.math.PI
 import kotlin.math.atan2
 import kotlin.math.roundToInt
 
-class CeromisUiPlugin : FlutterPlugin {
+class LiquidGlassTabPlugin : FlutterPlugin {
     private var channel: EventChannel? = null
     private var tilt: NavLightTilt? = null
 
     override fun onAttachedToEngine(binding: FlutterPlugin.FlutterPluginBinding) {
         tilt = NavLightTilt(binding.applicationContext)
-        channel = EventChannel(binding.binaryMessenger, "dev.ceromis.ceromis_ui/tilt")
+        channel = EventChannel(binding.binaryMessenger, "dev.ceromis.liquid_glass_tab_all_android/tilt")
         channel?.setStreamHandler(tilt)
     }
 
