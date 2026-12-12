@@ -1,0 +1,23 @@
+name: ceromis_ui
+description: A floating Flutter navigation bar with draggable glass refraction, elastic motion and tilt-responsive Android highlights.
+version: 0.1.0
+repository: https://github.com/Ceromis/ceromis_ui
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+  flutter: ">=3.38.0"
+dependencies:
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: dev.ceromis.ceromis_ui
+        pluginClass: CeromisUiPlugin
+  shaders:
+    - shaders/nav_backdrop.frag
+    - shaders/nav_content.frag

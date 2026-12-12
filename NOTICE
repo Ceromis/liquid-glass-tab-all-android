@@ -1,0 +1,11 @@
+Ceromis UI
+Derived from AdGuard Home Manager (Mod), commit 1e7630e.
+Copyright 2022 JGeek00
+Modifications Copyright 2026 liuzq2002
+https://github.com/liuzq2002/adguard-home-manager-mod
+https://github.com/JGeek00/adguard-home-manager
+
+Modifications Copyright 2026 Ceromis
+Extracted the navigation bar and shaders into a Flutter plugin with standalone
+Android sensor support, a sample app, configuration options and tests.
+See LICENSE for the Apache License, Version 2.0.
