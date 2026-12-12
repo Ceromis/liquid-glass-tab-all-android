@@ -96,7 +96,3 @@ flutter run
 ```
 
 查看 [示例源码](example/lib/main.dart) 和 [更新记录](CHANGELOG.md)。
-
-## 来源与许可
-
-导航栏从 [AdGuard Home Manager (Mod)](https://github.com/liuzq2002/adguard-home-manager-mod/commit/1e7630e) 独立提取，移除了宿主应用依赖。交互设计参考 [SukiSU](https://github.com/SukiSU-Nova/SukiSU-Nova) 和 [AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass)。采用 [Apache-2.0](LICENSE)，版权与修改说明见 [NOTICE](NOTICE)。
