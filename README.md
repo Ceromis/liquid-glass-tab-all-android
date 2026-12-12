@@ -1,6 +1,6 @@
 # Liquid Glass Tab All Android
 
-**面向大多数 Android 手机的 Flutter 液态玻璃 Tab 栏。** 支持 Android 7.0（API 24）及以上，接入普通 Flutter 应用即可使用，无需 Root，也不依赖某个品牌的系统界面。
+**面向大多数 Android 手机的 Flutter 液态玻璃 Tab 栏。** 支持 Android 7.0（API 24）及以上，接入普通 Flutter 应用即可使用。
 
 按住底栏，选中项会鼓起成透明水滴。左右拖动时，镜片会放大并折射经过的图标和文字。松手后，水滴回弹到目标标签。下图是示例应用在两个标签之间拖动时的截图。
 
